@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us Section</title>
+  <link rel="stylesheet" href="css/header.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    .about-section {
+      max-width: 1500px;
+      margin: 50px auto;
+      padding: 20px;
+    }
+
+    .about-section h2 {
+      color: #d95e2e;
+      margin-bottom: 10px;
+      font-size: 28px;
+    }
+
+    .about-section p.intro {
+      font-size: 23px;
+      font-weight: bold;
+      margin-bottom: 40px;
+    }
+
+    /* Row */
+    .about-row {
+      display: flex;
+      align-items: center;
+      margin-bottom: 50px;
+      gap: 30px;
+    }
+
+    .about-row img {
+      width: 100%;
+      height: 400px;
+      border-radius: 8px;
+    }
+
+    .about-text {
+      flex: 1;
+    }
+
+    .about-image {
+      flex: 1;
+    }
+
+    .about-text h3 {
+      font-size: 25px;
+      margin-bottom: 15px;
+      font-weight: bold;
+    }
+
+    .about-text p {
+      font-size: 20px;
+      line-height: 1.8;
+      color: black;
+    }
+
+    /* Responsive */
+
+    @media (max-width: 900px) {
+      .about-row {
+        flex-direction: column;
+      }
+      .about-text, .about-image {
+        flex: 100%;
+      }
+    }
+
+  .contacts-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #de6626;
+  border-radius: 16px;
+  padding: 24px 32px;
+  width: 100%;
+  max-width: 1500px;
+  margin: auto;
+  box-sizing: border-box;
+  margin-bottom: 30px;
+}
+
+.contacts-text {
+  color: #fff;
+  font-size: 1.25rem;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.contacts-call {
+  background: #fff;
+  color: black;
+  border-radius: 24px;
+  padding: 12px 28px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+  transition: background 0.2s;
+}
+
+.contacts-call:hover {
+  background: #f7e3d3;
+}
+@media (max-width: 1024px) {
+  .contacts-banner {
+    padding: 20px;
+  }
+  .contacts-text {
+    font-size: 1.1rem;
+  }
+  .contacts-call {
+    font-size: 0.95rem;
+    padding: 10px 22px;
+  }
+}
+@media (max-width: 768px) {
+  .contacts-banner {
+    flex-direction: column;
+    text-align: center;
+    gap: 16px;
+    padding: 20px;
+  }
+  .contacts-text {
+    font-size: 1rem;
+  }
+  .contacts-call {
+    width: 100%;
+    text-align: center;
+    padding: 12px;
+    font-size: 1rem;
+  }
+}
+@media (max-width: 480px) {
+  .contacts-text {
+    font-size: 0.95rem;
+  }
+  .contacts-call {
+    font-size: 0.9rem;
+    padding: 10px;
+  }
+}
+  </style>
+</head>
+<body>
+  <header class="header">
+    <div class="logo">
+      <img src="images/logo.png" alt="Logo">
+      <h2 style="color:#CD3A00; margin:0; font-size: 15px;">Electric dreams</h2>
+    </div>
+    <div class="buttons">
+      <button class="call-btn">Call (+91)1234567890</button>
+      <button class="book-btn">Book Now</button>
+    </div>
+  </header>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="search-box">
+      <span>🔍</span>
+      <input type="text" placeholder="Search electricians">
+    </div>
+
+    <!-- Hamburger -->
+    <div class="hamburger" id="hamburger">
+      <div></div>
+      <div></div>
+      <div></div>
+    </div>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li id="servicesMenu">
+         <a href="service.html">Services</a>
+         <span class="dropdown-toggle">▼</span> <!-- 🔹 separate arrow -->
+        <div class="dropdown">
+          <div>
+            <h3>Commercial services</h3>
+            <ul>
+              <li><a href="#">Commercial Lighting Installation</a></li>
+              <li><a href="#">Commercial Electrician</a></li>
+              <li><a href="#">Commercial Lighting</a></li>
+              <li><a href="#">Commercial Switchboard</a></li>
+              <li><a href="#">Electrical Testing & Tagging</a></li>
+              <li><a href="#">Electrical Maintenance</a></li>
+              <li><a href="#">Electrical Safety Inspection</a></li>
+              <li><a href="#">Emergency & Outdoor Security Lighting</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3>Residential services</h3>
+            <ul>
+              <li><a href="#">Air Conditioner Installation</a></li>
+              <li><a href="#">Appliance Installation</a></li>
+              <li><a href="#">CCTV & Alarm Installation</a></li>
+              <li><a href="#">Digital Antenna & TV Installation</a></li>
+              <li><a href="#">Electrical Safety Inspection</a></li>
+              <li><a href="#">Energy Assessment & Management</a></li>
+              <li><a href="#">Smart Home Installation</a></li>
+              <li><a href="#">Lighting, Fans and PowerPoints</a></li>
+              <li><a href="#">Smoke Alarm Installation</a></li>
+              <li><a href="#">Switchboard Health Check</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3>Why Choose Us?</h3>
+            <p>Trusted since 2015, we provide high-quality workmanship, competitive pricing, and outstanding customer service.</p>
+          </div>
+        </div>
+      </li>
+      <li><a href="emergency.html">Emergency electrician</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="areas.html">Areas we services</a></li>
+      <li><a href="account.html">Account</a></li>
+      <li><a href="#" id="cartLink">Cart <span id="cartCount">0</span></a></li>
+    </ul>
+  </nav>
+
+  <!-- Overlay -->
+  <div class="overlay" id="overlay"></div>
+
+  <!-- Cart Sidebar -->
+  <div class="cart-sidebar" id="cartSidebar">
+    <div class="cart-header">
+      <h3>Cart</h3>
+      <button class="cart-close" id="closeCart">×</button>
+    </div>
+    <div class="cart-content" id="cartContent">
+      <p>No items yet</p>
+    </div>
+
+    <!-- Book Now Button -->
+    <a href="checkout.html"><button class="cart-btn">Book now</button></a>
+
+    <!-- Offer Box -->
+    <div class="offer-box">
+      <p><b>Get visitation fees offer</b><br>On orders above ₹200</p>
+      <a href="#">View more offers</a>
+    </div>
+
+    <!-- UC Promise Box -->
+    <div class="uc-box">
+      <p><b>UC promise</b></p>
+      <ul>
+        <li>✔ Verified professionals</li>
+        <li>✔ Hassle free booking</li>
+        <li>✔ Transparent pricing</li>
+      </ul>
+    </div>
+  </div>
+   
+  <section class="about-section">
+    <h2>About Electric Dreams</h2>
+    <p class="intro">We are here to provide tailored solutions that meet your unique electrical needs.</p>
+
+    <!-- Row 1 -->
+    <div class="about-row">
+      <div class="about-image">
+        <img src="images/about1.jpg" alt="Team of Electricians">
+      </div>
+      <div class="about-text">
+        <h3>Who we are ?</h3>
+        <p>Electric dreams Group was founded with a passion for powering the community responsibly. 
+           We are a team of licensed Master Electricians and certified specialists in solar, air conditioning, 
+           and thermal imaging, dedicated to delivering the highest standard of service.</p>
+        <p>
+          <b>Electrical Contractors License:</b> 12356 <br>
+          <b>Solar Accreditation Australia:</b> S7638297 <br>
+          <b>Refrigeration License:</b> L109876 <br>
+          <b>Communication License:</b> T37634 <br>
+          <b>Cat1 Vibration Analysis</b><br>
+          <b>Cat 1 Infrared Thermal Imaging</b><br>
+          <b>Member of Master Electricians</b>
+        </p>
+      </div>
+    </div>
+
+    <!-- Row 2 -->
+    <div class="about-row">
+      <div class="about-text">
+        <h3>Our Services</h3>
+        <p>Our comprehensive range of services is designed to address a wide variety of energy needs 
+           across residential, commercial, and industrial sectors. From electrical installations and solar systems 
+           to EV charging stations, thermal imaging, and industrial lighting, our goal is to offer solutions 
+           that not only meet immediate requirements but also support long-term sustainability.</p>
+        <p>We work with leading brands like Clipsal, Tesla, and Solar Edge to ensure our clients receive the best 
+           products on the market. Whether you’re looking to save on energy costs, reduce environmental impact, 
+           or enhance your property’s value, we have the expertise and tools to make it happen.</p>
+      </div>
+      <div class="about-image">
+        <img src="images/about2.jpg" alt="Our Services">
+      </div>
+    </div>
+
+    <!-- Row 3 -->
+    <div class="about-row">
+      <div class="about-image">
+        <img src="images/about3.jpg" alt="Commitment">
+      </div>
+      <div class="about-text">
+        <h3>Our Commitment to You</h3>
+        <p>At electric dreams Solutions Group, client satisfaction isn’t just a goal; it’s the foundation 
+           of our business. We’re committed to transparent communication, exceptional customer service, 
+           and craftsmanship that lasts. From the initial consultation to project completion, we keep 
+           our clients informed every step of the way, ensuring their questions are answered, timelines 
+           are clear, and expectations are met.</p>
+        <p>Our reputation is built on trust and quality, and we take pride in every project we undertake. 
+           We’re here to make your transition to efficient, sustainable energy as smooth and rewarding as possible.</p>
+      </div>
+    </div>
+
+  </section>
+
+  <div class="contacts-banner">
+  <span class="contacts-text">
+    Get in Touch with Electric Dreams<br>
+    Electrical Today
+  </span>
+  <a class="contacts-call" href="tel:+911234567890">Call(+91)12345676890</a>
+</div>
+
+  <footer class="footer">
+    <div class="footer-container">
+      
+      <!-- Column 1 -->
+      <div class="footer-col">
+        <img src="images/logo.png" alt="Logo" style="width:120px; margin-bottom:15px;">
+        <h2 style="margin:0; font-size: 15px;">Electric dreams</h2>
+        <p>Voltaic Electrical provides expert residential, commercial, and emergency electrical services across Perth.</p>
+        <div class="social-icons">
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fas fa-envelope"></i></a>
+        </div>
+      </div>
+
+      <!-- Column 2 -->
+      <div class="footer-col">
+        <h3>Services</h3>
+        <ul>
+          <li><a href="#">Lighting</a></li>
+          <li><a href="#">Private Power Poles</a></li>
+          <li><a href="#">Smoke Alarms</a></li>
+          <li><a href="#">EV Chargers</a></li>
+          <li><a href="#">Air Conditioning</a></li>
+          <li><a href="#">Thermographic Imaging</a></li>
+          <li><a href="#">View All</a></li>
+        </ul>
+      </div>
+
+      <!-- Column 3 -->
+      <div class="footer-col">
+        <h3>Company</h3>
+        <ul>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Service Areas</a></li>
+          <li><a href="#">Contact</a></li>
+          <li><a href="#">Reviews</a></li>
+          <li><a href="#">Resources</a></li>
+          <li><a href="#">Sitemap</a></li>
+        </ul>
+      </div>
+
+      <!-- Column 4 -->
+      <div class="footer-col">
+        <h3>Get in Touch</h3>
+        <p><i class="fas fa-map-marker-alt"></i> Location, Chennai</p>
+        <p><i class="fas fa-phone"></i> (+91)1234567890</p>
+        <p>✉️ Support@electricdreams.com</p>
+      </div>
+
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

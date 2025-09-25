@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Electric Dreams</title>
+  <link rel="stylesheet" href="css/header.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap" rel="stylesheet">
+<style>
+    .services {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+      padding: 20px;
+    }
+
+    .service-card {
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      padding: 15px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      background: #fff;
+      text-align: left;
+      overflow: hidden;
+      margin: auto;
+      width: 50%;
+    }
+
+    .service-card img {
+      width: 80%;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 6px;
+      margin-bottom: 10px;
+      margin: auto;
+    }
+
+    .service-card h4 {
+      margin-bottom: 10px;
+      font-size: 16px;
+    }
+
+    /* price + time + view details row */
+    .meta-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 14px;
+      color: #555;
+      margin-bottom: 10px;
+    }
+
+    .meta-row span {
+      color: #333;
+      font-weight: bold;
+    }
+
+    .view-details {
+      background: none;
+      border: none;
+      color: #E25C26;
+      font-size: 13px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    .view-details:hover {
+      text-decoration: underline;
+    }
+
+    .add-btn {
+      background: #E25C26;
+      color: #fff;
+      border: none;
+      padding: 8px 15px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 14px;
+      font-weight: bold;
+      width: 100%;
+    }
+
+    .add-btn:hover {
+      background: #c94e20;
+    }
+@media (max-width: 992px) {
+  .services {
+    grid-template-columns: 1fr 1fr; /* 2 columns */
+  }
+
+  .service-card {
+    width: 100%; /* occupy full grid width */
+  }
+
+  .service-card img {
+    height: 180px;
+  }
+}
+@media (max-width: 600px) {
+  .services {
+    grid-template-columns: 1fr; /* single column */
+  }
+
+  .service-card {
+    width: 100%; /* full width */
+  }
+
+  .service-card img {
+    height: 160px;
+  }
+}
+.contact-bar {
+  margin-top: 40px;
+  background: #de6626;
+  border-radius: 16px;
+  max-width: 100%;
+  padding: 26px 12px 26px 42px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  margin-bottom: 30px;
+}
+.contact-bar-text {
+  color: #fff;
+  font-size: 1.32rem;
+  font-weight: 600;
+  line-height: 1.16;
+}
+.contact-bar-call {
+  background: #fff;
+  color: #202020;
+  border-radius: 24px;
+  padding: 14px 32px;
+  font-weight: 600;
+  font-size: 1rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+  text-decoration: none;
+  transition: background 0.18s;
+}
+.contact-bar-call:hover {
+  background: #f9e3d3;
+}
+</style>
+</head>
+<body>
+<header class="header">
+    <div class="logo">
+      <img src="images/logo.png" alt="Logo">
+      <h2 style="color:#CD3A00; margin:0; font-size: 15px;">Electric dreams</h2>
+    </div>
+    <div class="buttons">
+      <button class="call-btn">Call (+91)1234567890</button>
+      <button class="book-btn">Book Now</button>
+    </div>
+  </header>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="search-box">
+      <span>🔍</span>
+      <input type="text" placeholder="Search electricians">
+    </div>
+
+    <!-- Hamburger -->
+    <div class="hamburger" id="hamburger">
+      <div></div>
+      <div></div>
+      <div></div>
+    </div>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li id="servicesMenu">
+         <a href="service.html">Services</a>
+         <span class="dropdown-toggle">▼</span> <!-- 🔹 separate arrow -->
+        <div class="dropdown">
+          <div>
+            <h3>Commercial services</h3>
+            <ul>
+              <li><a href="#">Commercial Lighting Installation</a></li>
+              <li><a href="#">Commercial Electrician</a></li>
+              <li><a href="#">Commercial Lighting</a></li>
+              <li><a href="#">Commercial Switchboard</a></li>
+              <li><a href="#">Electrical Testing & Tagging</a></li>
+              <li><a href="#">Electrical Maintenance</a></li>
+              <li><a href="#">Electrical Safety Inspection</a></li>
+              <li><a href="#">Emergency & Outdoor Security Lighting</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3>Residential services</h3>
+            <ul>
+              <li><a href="#">Air Conditioner Installation</a></li>
+              <li><a href="#">Appliance Installation</a></li>
+              <li><a href="#">CCTV & Alarm Installation</a></li>
+              <li><a href="#">Digital Antenna & TV Installation</a></li>
+              <li><a href="#">Electrical Safety Inspection</a></li>
+              <li><a href="#">Energy Assessment & Management</a></li>
+              <li><a href="#">Smart Home Installation</a></li>
+              <li><a href="#">Lighting, Fans and PowerPoints</a></li>
+              <li><a href="#">Smoke Alarm Installation</a></li>
+              <li><a href="#">Switchboard Health Check</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3>Why Choose Us?</h3>
+            <p>Trusted since 2015, we provide high-quality workmanship, competitive pricing, and outstanding customer service.</p>
+          </div>
+        </div>
+      </li>
+      <li><a href="emergency.html">Emergency electrician</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="areas.html">Areas we services</a></li>
+      <li><a href="account.html">Account</a></li>
+      <li><a href="#" id="cartLink">Cart <span id="cartCount">0</span></a></li>
+    </ul>
+  </nav>
+
+  <!-- Overlay -->
+  <div class="overlay" id="overlay"></div>
+
+  <!-- Cart Sidebar -->
+  <div class="cart-sidebar" id="cartSidebar">
+    <div class="cart-header">
+      <h3>Cart</h3>
+      <button class="cart-close" id="closeCart">×</button>
+    </div>
+    <div class="cart-content" id="cartContent">
+      <p>No items yet</p>
+    </div>
+
+    <!-- Book Now Button -->
+    <a href="checkout.html"><button class="cart-btn">Book now</button></a>
+
+    <!-- Offer Box -->
+    <div class="offer-box">
+      <p><b>Get visitation fees offer</b><br>On orders above ₹200</p>
+      <a href="#">View more offers</a>
+    </div>
+
+    <!-- UC Promise Box -->
+    <div class="uc-box">
+      <p><b>UC promise</b></p>
+      <ul>
+        <li>✔ Verified professionals</li>
+        <li>✔ Hassle free booking</li>
+        <li>✔ Transparent pricing</li>
+      </ul>
+    </div>
+  </div>
+
+ <div class="services">
+    <div class="service-card">
+      <img src="images/img1.png" alt="Bulb holder">
+      <h4>Bulb/ Tubelight holder installation</h4>
+      <div class="meta-row">
+        <span>₹109 • 20 mins</span>
+        <a href="installation.html"><button class="view-details">View details</button></a>
+      </div>
+      <button class="add-btn" data-name="Bulb/ Tubelight holder installation" data-price="109">Add</button>
+    </div>
+
+    <div class="service-card">
+      <img src="images/img2.png" alt="CFL to LED">
+      <h4>CFL to LED replacement</h4>
+      <div class="meta-row">
+        <span>₹129 • 20 mins</span>
+       <a href="installation.html"><button class="view-details">View details</button></a>
+      </div>
+      <button class="add-btn" data-name="CFL to LED replacement" data-price="129">Add</button>
+    </div>
+
+    <div class="service-card">
+      <img src="images/img3.png" alt="Decorative lights install">
+      <h4>Decorative lights installation (per 5m)</h4>
+      <div class="meta-row">
+        <span>₹119 • 20 mins</span>
+        <a href="installation.html"><button class="view-details">View details</button></a>
+      </div>
+      <button class="add-btn" data-name="Decorative lights installation (per 5m)" data-price="119">Add</button>
+    </div>
+
+    <div class="service-card">
+      <img src="images/img4.png" alt="Decorative lights uninstall">
+      <h4>Decorative lights uninstallation (per 20m)</h4>
+      <div class="meta-row">
+        <span>₹148 • 20 mins</span>
+        <a href="installation.html"><button class="view-details">View details</button></a>
+      </div>
+      <button class="add-btn" data-name="Decorative lights uninstallation (per 20m)" data-price="148">Add</button>
+    </div>
+
+    <div class="service-card">
+      <img src="images/img5.png" alt="Lantern installation">
+      <h4>Decorative lantern installation</h4>
+      <div class="meta-row">
+        <span>₹99 • 30 mins</span>
+       <a href="installation.html"><button class="view-details">View details</button></a>
+      </div>
+      <button class="add-btn" data-name="Decorative lantern installation" data-price="99">Add</button>
+    </div>
+
+    <div class="service-card">
+      <img src="images/img6.png" alt="Chandelier 6 bulbs">
+      <h4>Chandelier installation (Upto 6 bulbs)</h4>
+      <div class="meta-row">
+        <span>₹549 • 20 mins</span>
+        <a href="installation.html"><button class="view-details">View details</button></a>
+      </div>
+      <button class="add-btn" data-name="Chandelier installation (Upto 6 bulbs)" data-price="549">Add</button>
+    </div>
+
+    <div class="service-card">
+      <img src="images/img7.png" alt="Chandelier more bulbs">
+      <h4>Chandelier installation (More than 6 bulbs)</h4>
+      <div class="meta-row">
+        <span>₹1099 • 30 mins</span>
+        <a href="installation.html"><button class="view-details">View details</button></a>
+      </div>
+      <button class="add-btn" data-name="Chandelier installation (More than 6 bulbs)" data-price="1099">Add</button>
+    </div>
+  </div>
+
+   <div class="contact-bar">
+    <div class="contact-bar-text">Get in Touch with Electric Dreams<br />Electrical Today</div>
+    <a class="contact-bar-call" href="tel:+911234567890">Call(+91)12345676890</a>
+  </div>
+
+<footer class="footer">
+    <div class="footer-container">
+      
+      <!-- Column 1 -->
+      <div class="footer-col">
+        <img src="images/logo.png" alt="Logo" style="width:120px; margin-bottom:15px;">
+        <h2 style="margin:0; font-size: 15px;">Electric dreams</h2>
+        <p>Voltaic Electrical provides expert residential, commercial, and emergency electrical services across Perth.</p>
+        <div class="social-icons">
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fas fa-envelope"></i></a>
+        </div>
+      </div>
+
+      <!-- Column 2 -->
+      <div class="footer-col">
+        <h3>Services</h3>
+        <ul>
+          <li><a href="#">Lighting</a></li>
+          <li><a href="#">Private Power Poles</a></li>
+          <li><a href="#">Smoke Alarms</a></li>
+          <li><a href="#">EV Chargers</a></li>
+          <li><a href="#">Air Conditioning</a></li>
+          <li><a href="#">Thermographic Imaging</a></li>
+          <li><a href="#">View All</a></li>
+        </ul>
+      </div>
+
+      <!-- Column 3 -->
+      <div class="footer-col">
+        <h3>Company</h3>
+        <ul>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Service Areas</a></li>
+          <li><a href="#">Contact</a></li>
+          <li><a href="#">Reviews</a></li>
+          <li><a href="#">Resources</a></li>
+          <li><a href="#">Sitemap</a></li>
+        </ul>
+      </div>
+
+      <!-- Column 4 -->
+      <div class="footer-col">
+        <h3>Get in Touch</h3>
+        <p><i class="fas fa-map-marker-alt"></i> Location, Chennai</p>
+        <p><i class="fas fa-phone"></i> (+91)1234567890</p>
+        <p>✉️ Support@electricdreams.com</p>
+      </div>
+
+    </div>
+  </footer>
+<script src="js/script.js"></script>
+</body>
+</html>
